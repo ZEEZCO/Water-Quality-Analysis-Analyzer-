@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Water Quality Analyzer</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+    <header>
+        <h1>WASH and Policy</h1>
+    </header>
+    <main>
+        <div class="container">
+            <div class="box1"><p><strong>WASH</strong> stands for Water, Sanitation, and Hygiene. It is a critical area of focus for improving public health and quality of life around the world. Access to clean water, proper sanitation facilities, and good hygiene practices are essential for preventing diseases and promoting overall well-being.</p></div>
+            <div class="box2"><p><strong>Water:</strong>Access to clean and safe drinking water is fundamental for human survival. It is essential for hydration, cooking, and maintaining personal hygiene. Contaminated water can lead to waterborne diseases such as cholera, dysentery, and typhoid.</p></div>
+            <div class="box3"><p><strong>Sanitation:</strong>Proper sanitation facilities are crucial for preventing the spread of diseases. This includes access to toilets, sewage systems, and waste management. Inadequate sanitation can lead to environmental pollution and health hazards.</p></div>
+            <div class="box4"><p><strong>Hygiene:</strong>Good hygiene practices, such as handwashing with soap, are vital for preventing the transmission of infectious diseases. Promoting hygiene education and awareness can significantly reduce the incidence of illnesses.</p></div>
+            <div class="box5"><p>Water quality testing, water treatment, and hygiene education are all important components of WASH initiatives. Organizations and governments around the world work to improve WASH conditions to enhance public health and quality of life for communities in need.</p></div>
+            
+        </div>
+        <p class="tothis">To this note, it is imperative as a water resource manager to work on water quality parameters.</p>
+        
+        
+        <h2>Input your water quality parameters data below:</h2>
+<h2>Water Quality Input</h2>
+
+<form id="waterForm">
+            <div>
+            <strong>PH Level:</strong>
+            <input id="ph" class="input-box" type="number" name="ph" step="0.001" required>
+           </div>
+           <div>
+            <strong>Chloride:</strong>
+            <input id="chloride" class="input-box" type="number" name="chloride" step="0.001" required>
+            </div>
+           <div>
+            <strong>Hardness:</strong>
+            <input id="hardness" class="input-box" type="number" name="hardness" step="0.001" required>
+            </div>
+           <div>
+            <strong>Turbidity:</strong>
+            <input id="turbidity" class="input-box" type="number" name="turbidity" step="0.001" required>
+            </div>
+           <div>
+            <strong>Alkalinity:</strong>
+            <input id="alkalinity" class="input-box" type="number" name="alkalinity" step="0.001" required>
+           </div>
+           <div>
+            <strong>TDS:</strong>
+            <input id="tds" class="input-box" type="number" name="tds" step="0.001" required>
+           </div>
+            <div>
+            <strong>Sulfate:</strong>
+            <input id="sulfate" class="input-box" type="number" name="sulfate" step="0.001" required>
+            </div>
+           <div>
+            <strong>Phosphate:</strong>
+            <input id="phosphate" class="input-box" type="number" name="phosphate" step="0.001" required>
+           </div>
+           <div>            
+            <strong>Fluoride:</strong>
+            <input id="fluoride" class="input-box" type="number" name="fluoride" step="0.001" required>
+            </div>
+           <div>
+            <strong>Iron (Fe):</strong>
+            <input id="iron" class="input-box" type="number" name="iron" step="0.001" required>
+            </div>
+           <div>
+            <strong>Manganese (Mn):</strong>
+            <input id="manganese" class="input-box" type="number" name="manganese" step="0.001" required>
+            </div>
+           <div>
+            <strong>Copper (Cu):</strong>
+            <input id="copper" class="input-box" type="number" name="copper" step="0.001" required>
+            </div>
+           <div>            
+            <strong>Zinc (Zn):</strong>
+            <input id="zinc" class="input-box" type="number" name="zinc" step="0.001" required>
+            </div>
+           <div>
+            <strong>Lead (Pb):</strong>
+            <input id="lead" class="input-box" type="number" name="lead" step="0.001" required>
+            </div>
+           <div>
+            <strong>Cadmium (Cd):</strong>
+            <input id="cadmium" class="input-box" type="number" name="cadmium" step="0.001" required>
+            </div>
+           <div>
+            <strong>Chromium (Cr):</strong>
+            <input id="chromium" class="input-box" type="number" name="chromium" step="0.001" required>
+            </div>
+           <div>
+            <strong>Nickel (Ni):</strong>
+            <input id="nickel" class="input-box" type="number" name="nickel" step="0.001" required>
+            </div>
+           <div>
+            <strong>Ammonia:</strong>
+            <input id="ammonia" class="input-box" type="number" name="ammonia" step="0.001" required>
+            </div>
+           <div>
+            <strong>Nitrate:</strong>
+            <input id="nitrate" class="input-box" type="number" name="nitrate" step="0.001" required>
+            </div>
+           <div>
+            <strong>Nitrite:</strong>
+            <input id="nitrite" class="input-box" type="number" name="nitrite" step="0.001" required>
+            </div>
+           <div>
+            <strong>Phosphorus:</strong>
+            <input id="phosphorus" class="input-box" type="number" name="phosphorus" step="0.001" required>
+            </div>
+           <div>
+            <strong>Biochemical Oxygen Demand (BOD):</strong>
+            <input id="bod" class="input-box" type="number" name=" bod" step="0.001" required>
+            </div>
+           <div>
+            <strong>Chemical Oxygen Demand (COD):</strong>
+            <input id="cod" class="input-box" type="number" name="cod" step="0.001" required>
+            </div>
+           <div>
+            <strong>Total Coliforms:</strong>
+            <input id="total" class="input-box" type="number" name="total_coliforms" step="0.001" required>
+            </div>
+           <div>
+            <strong>Fecal Coliforms:</strong>
+            <input id="fecal" class="input-box" type="number" name="fecal_coliforms" step="0.001" required>
+            </div>
+           <div>
+            <strong>E. coli:</strong>
+            <input id="ecoli" class="input-box" type="number" name="ecoli" step="0.001" required>
+            </div>
+
+            <br><br>
+            <button type="submit">Submit</button>
+</form>
+<div class="results-container">
+    <div>
+        <h3>Results</h3>
+        <div id="results"></div>
+    </div>
+
+    <div>
+        <h3>Recommendations</h3>
+        <div id="recommendations"></div>
+    </div>
+</div>
+<script>
+document.getElementById("waterForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const data = {
+        ph: parseFloat(document.getElementById("ph").value),
+        turbidity: parseFloat(document.getElementById("turbidity").value),
+        tds: parseFloat(document.getElementById("tds").value),
+        hardness: parseFloat(document.getElementById("hardness").value),
+        chloride: parseFloat(document.getElementById("chloride").value),
+        sulfate: parseFloat(document.getElementById("sulfate").value),
+        phosphate: parseFloat(document.getElementById("phosphate").value),
+        fluoride: parseFloat(document.getElementById("fluoride").value),
+        iron: parseFloat(document.getElementById("iron").value),
+        manganese: parseFloat(document.getElementById("manganese").value),
+        copper: parseFloat(document.getElementById("copper").value),
+        zinc: parseFloat(document.getElementById("zinc").value),
+        lead: parseFloat(document.getElementById("lead").value),
+        cadmium: parseFloat(document.getElementById("cadmium").value),
+        chromium: parseFloat(document.getElementById("chromium").value),
+        nickel: parseFloat(document.getElementById("nickel").value),
+        ammonia: parseFloat(document.getElementById("ammonia").value),
+        nitrate: parseFloat(document.getElementById("nitrate").value),
+        nitrite: parseFloat(document.getElementById("nitrite").value),
+        phosphorus: parseFloat(document.getElementById("phosphorus").value),
+        bod: parseFloat(document.getElementById("bod").value),
+        cod: parseFloat(document.getElementById("cod").value),
+        total_coliforms: parseFloat(document.getElementById("total").value),
+        fecal_coliforms: parseFloat(document.getElementById("fecal").value),
+        ecoli: parseFloat(document.getElementById("ecoli").value)
+    };
+
+    const response = await fetch("http://127.0.0.1:5000/analyze", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+    });
+
+    const result = await response.json();
+
+    let formattedResults = "";
+    for (let key in result.results) {
+        let status = result.results[key];
+
+        if (status === "Within Standard") {
+            formattedResults += `<p style="color: black;">✅ <b>${key.toUpperCase()}</b>: ${status}</p>`;
+        } else {
+            formattedResults += `<p style="color: black;">⚠️ <b>${key.toUpperCase()}</b>: ${status}</p>`;
+        }
+    }
+
+    document.getElementById("results").innerHTML =
+        formattedResults;
+
+    document.getElementById("recommendations").innerHTML =
+        // result.recommendations.join("<br>");
+        result.recommendations.map(rec => `<p style="color: black; font-style: italic;">${rec}</p>`).join("");
+});
+</script>
+
+</body>
+</html>
